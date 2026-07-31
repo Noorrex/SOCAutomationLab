@@ -1,6 +1,6 @@
 # SOC Automation Lab
 
-Day 1 — project planning and onboarding. This repository will host experiments, tooling, and automation for analyzing security telemetry and automating response workflows.
+A Python-based SOC automation lab for analysing security events, detecting suspicious activity, integrating threat intelligence, and automating incident response workflows.
 
 ## Project Goals
 
@@ -8,73 +8,57 @@ Day 1 — project planning and onboarding. This repository will host experiments
 - Detect suspicious activity
 - Integrate threat intelligence sources
 - Automate incident response workflows
-- Learn defensive security engineering practices
+- Develop practical defensive security engineering skills
 
 ## Planned Technologies
 
 - Python
-- APIs
+- REST APIs
 - Docker
-- GitHub Actions (CI)
+- GitHub Actions
 - Security monitoring tools
 - Threat intelligence platforms
 
+## Development Progress
+
+### Phase 1 — Foundation [Complete]
+- [x] Repository setup
+- [x] Project structure created
+- [x] Git version control configured
+- [x] Development environment prepared
+
+### Phase 2 — Security Event Analysis 
+- [ ] Log ingestion module
+- [ ] Security event parsing
+- [ ] Suspicious activity detection
+
+### Phase 3 — Threat Intelligence Integration
+- [ ] External threat intelligence APIs
+- [ ] IP reputation checks
+- [ ] Event enrichment
+
+### Phase 4 — Automation & Deployment
+- [ ] Incident reporting
+- [ ] Docker deployment
+- [ ] CI/CD pipeline
+
+## Repository Structure
+
+```text
+SOCAutomationLab/
+
+├── src/ # Application source code
+├── tests/ # Automated tests
+├── logs/ # Sample security logs
+├── reports/ # Generated reports
+├── docs/ # Documentation
+├── screenshots/ # Project visuals
+
+├── Dockerfile
+├── requirements.txt
+└── README.md
+```
 ## Status
 
-This is Day 1: no code yet. The README documents goals, setup steps, and immediate next steps so contributors can onboard quickly.
+Currently still in development and the focus of this project is to build a Python security event analysis engine in then will expand into threat intelligence integration and automated response workflows. 
 
-## Quickstart (Day 1)
-
-Prerequisites:
-
-- Python 3.10+ (or your project Python of choice)
-- Git
-- Optional: Docker
-
-Setup (Windows PowerShell example):
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install --upgrade pip
-pip install -r requirements.txt.txt
-```
-
-Run tests (if/when added):
-
-```powershell
-pytest
-```
-
-If you prefer Docker, a `Dockerfile` is present — we'll add build/run instructions as the project matures.
-
-## Repo layout
-
-- `DockerFile` — container build (placeholder)
-- `README.md` — this file
-- `requirements.txt.txt` — Python dependencies (Day 1)
-- `docs/` — documentation and design notes
-- `logs/` — example logs / captures
-- `reports/` — generated reports and analysis outputs
-- `screenshots/` — optional visual artifacts
-- `src/` — source code (to be created)
-- `tests/` — tests (to be created)
-
-## Contributing
-
-1. Fork the repo and create a feature branch.
-2. Open a PR with a clear description of changes.
-3. Keep changes small and focused; add tests where appropriate.
-
-## Next steps (short list)
-
-- Add a minimal `src/` entrypoint and example parser
-- Add a `requirements.txt` (normalized name) or `pyproject.toml`
-- Add a GitHub Actions CI workflow for linting and tests
-- Provide an example log sample and an automated analysis demo
-
-## Contact / License
-
-If you have questions or want to contribute, open an issue or PR.
-
-License: MIT (add a LICENSE file when ready)
