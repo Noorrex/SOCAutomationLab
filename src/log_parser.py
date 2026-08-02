@@ -21,14 +21,14 @@ def parse_log(log):
         "time": parts[1],
         "level": parts[2],
         "event": parts[3],
-        "user": [parts[4].split("=")[1]],
-        "ip": [parts[5].split("=")[1]]
+        "user": parts[4].split("=")[1],
+        "ip": parts[5].split("=")[1]
     }
 
     return event
 
 """
 
-    Parse a single log entry and returns with date, time, level, and event with a dictionary
+    Parse a single log entry and returns with details with a dictionary
     
     """
