@@ -28,9 +28,9 @@ A Python-based SOC automation lab for analysing security events, detecting suspi
 - [x] Development environment prepared
 
 ### Phase 2 — Security Event Analysis 
-- [ ] Log ingestion module
-- [ ] Security event parsing
-- [ ] Suspicious activity detection
+- [x] Log ingestion module
+- [x] Security event parsing
+- [x] Suspicious activity detection
 
 ### Phase 3 — Threat Intelligence Integration
 - [ ] External threat intelligence APIs
