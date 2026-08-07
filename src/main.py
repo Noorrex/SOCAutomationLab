@@ -1,9 +1,11 @@
 from log_parser import read_logs, parse_log
 from detector import failed_login_attempts
 from alert import create_alert
+from reporter import save_alert
 
 log_file= 'logs/auth.log'
 logs = read_logs(log_file)
+
 
 events = []
 
@@ -17,6 +19,8 @@ for ip, attempts in failed_attempts.items():
     if attempts >= 3: 
         alert = create_alert(ip, attempts)
 
+
+        save_alert(alert)
 
         print("|" * 40), print("SECUITY ALERT"), print("|" * 40)
 

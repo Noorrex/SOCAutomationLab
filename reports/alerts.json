@@ -1,0 +1,16 @@
+[
+    {
+        "alert_type": "Brute Force Attack",
+        "severity": "HIGH",
+        "source_ip": "203.0.113.15",
+        "failed_attempts": 3,
+        "description": "Multiple failed login attempts detected from IP address 203.0.113.15."
+    },
+    {
+        "alert_type": "Brute Force Attack",
+        "severity": "HIGH",
+        "source_ip": "203.0.113.15",
+        "failed_attempts": 3,
+        "description": "Multiple failed login attempts detected from IP address 203.0.113.15."
+    }
+]
