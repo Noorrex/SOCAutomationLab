@@ -4,43 +4,49 @@ A Python-based SOC automation lab for analysing security events, detecting suspi
 
 ## Project Goals
 
-- Analyse security logs
-- Detect suspicious activity
-- Integrate threat intelligence sources
-- Automate incident response workflows
-- Develop practical defensive security engineering skills
+* Analyse security logs
+* Detect suspicious activity
+* Integrate threat intelligence sources
+* Automate incident response workflows
+* Develop practical defensive security engineering skills
 
 ## Planned Technologies
 
-- Python
-- REST APIs
-- Docker
-- GitHub Actions
-- Security monitoring tools
-- Threat intelligence platforms
+* Python
+* REST APIs
+* Docker
+* GitHub Actions
+* Security monitoring tools
+* Threat intelligence platforms
 
 ## Development Progress
 
 ### Phase 1 — Foundation [Complete]
-- [x] Repository setup
-- [x] Project structure created
-- [x] Git version control configured
-- [x] Development environment prepared
 
-### Phase 2 — Security Event Analysis 
-- [x] Log ingestion module
-- [x] Security event parsing
-- [x] Suspicious activity detection
+* [x] Repository setup
+* [x] Project structure created
+* [x] Git version control configured
+* [x] Development environment prepared
+
+### Phase 2 — Security Event Analysis [Complete]
+
+* [x] Log ingestion module
+* [x] Security event parsing
+* [x] Suspicious activity detection
+* [x] Security alert generation
+* [x] JSON alert reporting
 
 ### Phase 3 — Threat Intelligence Integration
-- [ ] External threat intelligence APIs
-- [ ] IP reputation checks
-- [ ] Event enrichment
+
+* [ ] External threat intelligence APIs
+* [ ] IP reputation checks
+* [ ] Event enrichment
 
 ### Phase 4 — Automation & Deployment
-- [ ] Incident reporting
-- [ ] Docker deployment
-- [ ] CI/CD pipeline
+
+* [ ] Incident reporting
+* [ ] Docker deployment
+* [ ] CI/CD pipeline
 
 ## Repository Structure
 
@@ -58,7 +64,9 @@ SOCAutomationLab/
 ├── requirements.txt
 └── README.md
 ```
+
 ## Status
 
-Currently still in development and the focus of this project is to build a Python security event analysis engine in then will expand into threat intelligence integration and automated response workflows. 
+Phase 2 is complete. The project currently provides a Python-based security event analysis engine capable of ingesting and parsing security logs, detecting repeated failed login attempts, generating security alerts, and storing alert history as JSON reports.
 
+The next stage is to integrate external threat intelligence sources to enrich detected security events with IP reputation and other contextual information.
