@@ -35,6 +35,7 @@ A Python-based SOC automation lab for analysing security events, detecting suspi
 * [x] Suspicious activity detection
 * [x] Security alert generation
 * [x] JSON alert reporting
+* [x] Automated tests for detection and alerting
 
 ### Phase 3 — Threat Intelligence Integration
 

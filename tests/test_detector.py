@@ -76,3 +76,34 @@ def test_save_alert(tmp_path, monkeypatch ):
         assert saved_alert == [alert]
 
 
+def test_save_alert_multiple(tmp_path, monkeypatch):
+    reports_folder = tmp_path / "reports"
+    reports_folder.mkdir()
+
+    monkeypatch.chdir(tmp_path)
+
+    alert_1 = {
+
+        "alert_type": "Brute Force Attack",
+        "severity": "HIGH",
+        "source_ip": "203.0.113.15",
+        "failed_attempts": 3,
+        "description": "Multiple failed login attempts detected from IP address 203.0.113.15 "
+    }
+
+    alert_2 = {
+
+        "alert_type": "Brute Force Attack",
+        "severity": "HIGH",
+        "source_ip": "192.0.122.16",
+        "failed_attempts": 2,
+        "description": "Multiple failed login attempts detected from IP address 192.0.122.16 "
+    }
+
+    save_alert(alert_1)
+    save_alert(alert_2)
+
+    with open(reports_folder / "alerts.json", "r") as file:
+        saved_alerts = json.load(file)
+
+        assert saved_alerts == [alert_1, alert_2]
