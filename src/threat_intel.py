@@ -27,5 +27,4 @@ def check_ip(ip):
         print(f"Threat intelligence request failed: {error}")
         return None
 
-#print(check_ip("213.120.100.1"))
 

@@ -39,9 +39,11 @@ A Python-based SOC automation lab for analysing security events, detecting suspi
 
 ### Phase 3 — Threat Intelligence Integration
 
-* [ ] External threat intelligence APIs
-* [ ] IP reputation checks
-* [ ] Event enrichment
+- [x] External threat intelligence API
+- [x] IP reputation checks
+- [x] API error handling
+- [x] Automated threat intelligence tests
+- [ ] Event enrichment
 
 ### Phase 4 — Automation & Deployment
 
@@ -68,6 +70,10 @@ SOCAutomationLab/
 
 ## Status
 
-Phase 2 is complete. The project currently provides a Python-based security event analysis engine capable of ingesting and parsing security logs, detecting repeated failed login attempts, generating security alerts, and storing alert history as JSON reports.
+Phase 2 is complete and Phase 3 is currently in development.
 
-The next stage is to integrate external threat intelligence sources to enrich detected security events with IP reputation and other contextual information.
+The project currently provides a Python-based security event analysis engine capable of ingesting and parsing security logs, detecting repeated failed login attempts, generating security alerts, storing alert history as JSON reports, and querying GreyNoise for threat intelligence.
+
+The threat intelligence module includes API timeout handling, HTTP error handling, 404 handling, and automated tests.
+
+The next stage is to integrate threat intelligence directly into security alerts through event enrichment.
