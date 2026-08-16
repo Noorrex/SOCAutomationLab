@@ -2,6 +2,7 @@ from reporter import save_alert
 import json 
 from detector import failed_login_attempts
 from alert import create_alert
+from src import threat_intel
 
 def test_failed_login_attempts():
     events = [
@@ -44,13 +45,15 @@ def test_multiple_ips_failed_login_attempts():
 
 def test_create_alert():
 
-    alert = create_alert("203.0.113.15", 3)
+    threat_intel = {"ip": "203.0.113.15", "found": False, "message": "IP address not found in GreyNoise database."}
+    alert = create_alert("203.0.113.15", 3, threat_intel)
 
     assert alert["alert_type"] == "Brute Force Attack"
     assert alert["severity"] == "HIGH"
     assert alert["source_ip"] == "203.0.113.15"
     assert alert["failed_attempts"] == 3
     assert alert["description"] == "Multiple failed login attempts detected from IP address 203.0.113.15."
+    assert alert["threat_intelligence"] == threat_intel
 
 def test_save_alert(tmp_path, monkeypatch ):
     reports_folder = tmp_path / "reports"
