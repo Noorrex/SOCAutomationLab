@@ -95,6 +95,16 @@ GitHub Actions automatically:
 
 The test suite currently contains 8 tests covering detection, alert generation, reporting, threat intelligence, and API failure handling.
 
+## Demo
+
+### Automated Tests
+
+![Automated tests passing](screenshots/tests_passing.png)
+
+### Security Alert Generation
+
+![Security alert output](screenshots/security_alert.png) 
+
 ## Status
 
 Phase 3 is complete and Phase 4 is in progress.

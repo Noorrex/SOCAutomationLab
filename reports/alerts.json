@@ -62,5 +62,17 @@
             "found": false,
             "message": "IP address not found in GreyNoise database."
         }
+    },
+    {
+        "alert_type": "Brute Force Attack",
+        "severity": "HIGH",
+        "source_ip": "203.0.113.15",
+        "failed_attempts": 3,
+        "description": "Multiple failed login attempts detected from IP address 203.0.113.15.",
+        "threat_intelligence": {
+            "ip": "203.0.113.15",
+            "found": false,
+            "message": "IP address not found in GreyNoise database."
+        }
     }
 ]
